@@ -14,10 +14,12 @@ Schema design and validation with ENUM other
 1.server.js to run express app at port 8000
 
 **ROUTES**
-all routes in uploadRoutes folder
+all routes in studentRoutes.js file
 
-1.POST: /api/register ---> register the student data to Database 
+1.POST: /api/register ---> register the student data to Database
+ 
 *Requst Format* 
+
 {
     "name":"vivek",
     "roll_no":241210132,
@@ -30,7 +32,6 @@ all routes in uploadRoutes folder
         "menu_rating": 5,
         "veg_selections": ["Aloo","Paneer","Other"]
     }
-
 }
 
 
